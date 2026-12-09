@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Kinai's Travel Agency</title>
+  </head>
+  <body>
+    <div class="row black center-content">
+      <img src="Images/office.png" alt="Office" class="bg-image" id="main-bg" />
+
+      <div class="logo-container" onclick="resetAll()" title="Back to Office">
+        <img src="Images/logo.png" alt="Logo" class="logo-img" />
+      </div>
+
+      <div class="passport-bar">
+        <span class="passport-label">🛂 Passport Stamps:</span>
+        <div class="stamps-row">
+          <span class="stamp" id="stamp-japan">🇯🇵 TYO</span>
+          <span class="stamp" id="stamp-italy">🇮🇹 MIL</span>
+          <span class="stamp" id="stamp-egypt">🇪🇬 CAI</span>
+          <span class="stamp" id="stamp-hawaii">🌺 HNL</span>
+        </div>
+      </div>
+
+      <div class="description-card">
+        <span class="trip-badge" id="dest-badge">✈️ Start Your Adventure</span>
+        <h2 id="dest-title">Kinai's Travel Agency</h2>
+        <p id="dest-text">
+          Explore wonderful places around the world! Click any destination below
+          to view details and plan your trip.
+        </p>
+
+        <div class="local-info">
+          <div class="info-item">
+            <span class="info-label">Best Time</span>
+            <span class="info-value" id="dest-season">Year-Round</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Currency</span>
+            <span class="info-value" id="dest-currency">USD ($)</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Flight</span>
+            <span class="info-value" id="dest-flight">LAX Hub</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row2">
+      <div class="box center-content" id="box-japan" onclick="showJapan()">
+        <img src="Images/japan.png" alt="Japan" />
+      </div>
+
+      <div class="box center-content" id="box-italy" onclick="showItaly()">
+        <img src="Images/italy.png" alt="Italy" />
+      </div>
+
+      <div class="box" id="box-egypt" onclick="showEgypt()">
+        <img src="Images/egypt.png" alt="Egypt" />
+      </div>
+
+      <div class="box" id="box-hawaii" onclick="showHawaii()">
+        <img src="Images/hawaii.png" alt="Hawaii" />
+      </div>
+    </div>
+
+    <audio id="japan-sound" src="sounds/japan.mp3"></audio>
+    <audio id="italy-sound" src="sounds/italy.mp3"></audio>
+    <audio id="egypt-sound" src="sounds/egypt.mp3"></audio>
+    <audio id="hawaii-sound" src="sounds/hawaii.mp3"></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
