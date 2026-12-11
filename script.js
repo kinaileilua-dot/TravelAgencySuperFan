@@ -1,12 +1,8 @@
 console.log("JavaScript is linked and ready to go!");
 
 var mainBg = document.getElementById("main-bg");
-var destBadge = document.getElementById("dest-badge");
 var destTitle = document.getElementById("dest-title");
 var destText = document.getElementById("dest-text");
-var destSeason = document.getElementById("dest-season");
-var destCurrency = document.getElementById("dest-currency");
-var destFlight = document.getElementById("dest-flight");
 
 var stampJapan = document.getElementById("stamp-japan");
 var stampItaly = document.getElementById("stamp-italy");
@@ -56,13 +52,9 @@ function showJapan() {
   mainBg.src = "Images/japan.png";
   triggerImageFade();
 
-  destBadge.textContent = "🌸 East Asia • Cultural & Scenic";
-  destTitle.textContent = "Kyoto & Tokyo, Japan";
+  destTitle.textContent = "Tokyo & Kyoto, Japan";
   destText.textContent =
-    "Experience breathtaking cherry blossoms, historic temples, Mount Fuji views, and world-famous cuisine across Japan.";
-  destSeason.textContent = "Mar–May";
-  destCurrency.textContent = "JPY (¥)";
-  destFlight.textContent = "11h 45m";
+    "Visit historic temples, see Mount Fuji and the cherry blossoms, and try authentic Japanese food.";
 
   japanSound.play();
 }
@@ -76,13 +68,9 @@ function showItaly() {
   mainBg.src = "Images/italy.png";
   triggerImageFade();
 
-  destBadge.textContent = "🍝 Europe • Historic & Coastal";
   destTitle.textContent = "Northern Italy";
   destText.textContent =
-    "Stroll across historic stone bridges, explore scenic mountain towns, and enjoy authentic Italian food by the water.";
-  destSeason.textContent = "Apr–Jun";
-  destCurrency.textContent = "EUR (€)";
-  destFlight.textContent = "12h 10m";
+    "Walk through scenic mountain towns, explore historic bridges, and enjoy amazing pasta by the river.";
 
   italySound.play();
 }
@@ -96,13 +84,9 @@ function showEgypt() {
   mainBg.src = "Images/egypt.png";
   triggerImageFade();
 
-  destBadge.textContent = "🐪 North Africa • Ancient Wonders";
   destTitle.textContent = "Giza, Egypt";
   destText.textContent =
-    "Journey through golden desert sands and witness the ancient Great Pyramids at sunset on a guided camel tour.";
-  destSeason.textContent = "Oct–Apr";
-  destCurrency.textContent = "EGP (E£)";
-  destFlight.textContent = "15h 30m";
+    "Take a camel ride through the desert and see the Great Pyramids up close at sunset.";
 
   egyptSound.play();
 }
@@ -116,13 +100,9 @@ function showHawaii() {
   mainBg.src = "Images/hawaii.png";
   triggerImageFade();
 
-  destBadge.textContent = "🌴 Pacific Islands • Beach & Relaxation";
   destTitle.textContent = "Tropical Hawaii";
   destText.textContent =
-    "Unwind on warm sandy beaches, watch golden ocean sunsets, and relax beneath swaying palm trees.";
-  destSeason.textContent = "Apr–Oct";
-  destCurrency.textContent = "USD ($)";
-  destFlight.textContent = "5h 45m";
+    "Relax on warm sandy beaches, watch ocean sunsets, and enjoy island life under the palm trees.";
 
   hawaiiSound.play();
 }
@@ -139,11 +119,7 @@ function resetAll() {
   mainBg.src = "Images/office.png";
   triggerImageFade();
 
-  destBadge.textContent = "✈️ Start Your Adventure";
   destTitle.textContent = "Kinai's Travel Agency";
   destText.textContent =
     "Explore wonderful places around the world! Click any destination below to view details and plan your trip.";
-  destSeason.textContent = "Year-Round";
-  destCurrency.textContent = "USD ($)";
-  destFlight.textContent = "LAX Hub";
 }
